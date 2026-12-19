@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucky Motor — Bengkel Sepeda Motor di Kerambitan, Tabanan, Bali</title>
+<meta name="description" content="Lucky Motor, bengkel sepeda motor di Samsam, Kerambitan, Tabanan. Servis rutin, perbaikan mesin, ganti oli, ganti ban, dan sparepart. Rating 4,1 dari 70 ulasan Google.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lucky Motor — Bengkel Sepeda Motor, Tabanan">
+<meta property="og:description" content="Servis cepat, jujur, dan terpercaya untuk motor Anda.">
+<!-- GANTI: alamat website asli dan gambar pratinjau (1200x630) -->
+<meta property="og:url" content="https://www.contoh-lucky-motor.com/">
+<meta property="og:image" content="https://www.contoh-lucky-motor.com/og.jpg">
+<meta name="theme-color" content="#1f2124">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Lucky Motor",
+  "description": "Bengkel sepeda motor: servis rutin, perbaikan mesin, ganti oli, ganti ban, dan sparepart.",
+  "telephone": "+6285792396800",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Samsam, Kec. Kerambitan",
+    "addressLocality": "Kabupaten Tabanan",
+    "addressRegion": "Bali",
+    "postalCode": "82161",
+    "addressCountry": "ID"
+  },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.1", "reviewCount": "70" },
+  "closes": "17:00"
+}
+</script>
+
+<style>
+:root{
+  --ink:#1f2124; --ink2:#2b2e33; --line:#3a3e44;
+  --paper:#fff; --soft:#f4f4f2; --text:#23262a; --muted:#5d636b;
+  --accent:#ffb400; --accent-d:#e09a00; --wa:#1faa59;
+  --r:16px; --shadow:0 6px 24px rgba(20,22,25,.09);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+h1,h2,h3{line-height:1.2;font-weight:700}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:12px}
+.lead{color:var(--muted);max-width:56ch;margin-bottom:36px}
+.ico{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Tombol */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 1rem 'Poppins',sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#178f4a}
+.btn-acc{background:var(--accent);color:var(--ink)}.btn-acc:hover{background:var(--accent-d)}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:var(--ink2)}
+
+/* Navbar */
+header{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;font-size:1.3rem;text-decoration:none;letter-spacing:-.01em}
+.logo b{color:var(--accent)}
+.menu{display:flex;gap:6px;align-items:center;list-style:none;padding:0}
+.menu a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;font-size:.93rem;font-weight:500;color:#d6d8db}
+.menu a:hover,.menu a.on{color:#fff;background:var(--ink2);box-shadow:inset 0 -3px 0 var(--accent)}
+.menu .btn{min-height:42px;padding:0 18px;font-size:.9rem;color:#fff}
+.burger{display:none;background:none;border:0;color:#fff;width:48px;height:48px;cursor:pointer}
+@media(max-width:860px){
+  .burger{display:grid;place-items:center}
+  .menu{position:absolute;inset:68px 0 auto 0;flex-direction:column;align-items:stretch;background:var(--ink);padding:10px 20px 22px;display:none;border-top:1px solid var(--line)}
+  .menu.open{display:flex}
+  .menu a{padding:14px}
+}
+
+/* Hero: pita garis kuning-hitam khas bengkel */
+.hero{background:var(--ink);color:#fff;padding:64px 0 88px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(-45deg,var(--accent) 0 18px,var(--ink) 18px 36px)}
+.hero .wrap{display:grid;gap:40px;grid-template-columns:1.25fr .75fr;align-items:center}
+.hero h1{font-size:clamp(2.1rem,6.5vw,3.6rem);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.hero p{color:#c9ccd0;font-size:1.08rem;max-width:46ch;margin-bottom:28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--ink2);border:1px solid var(--line);font-size:.88rem;font-weight:500}
+.chip .star{color:var(--accent)}
+.dot{width:10px;height:10px;border-radius:50%;background:#888}
+.dot.buka{background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.2)}
+.dot.tutup{background:#ff6b5e}
+.card-hero{background:var(--paper);color:var(--text);border-radius:var(--r);padding:26px;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(1.5deg)}
+.card-hero h3{font-size:1.05rem;margin-bottom:4px}
+.card-hero .big{font-size:2.6rem;font-weight:800;line-height:1}
+.card-hero .big span{color:var(--accent-d)}
+.card-hero small{color:var(--muted)}
+.card-hero hr{border:0;border-top:2px dashed #d8d9dc;margin:16px 0}
+.card-hero li{list-style:none;display:flex;gap:10px;align-items:center;padding:3px 0;font-size:.93rem}
+.card-hero ul{padding:0}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.card-hero{transform:none}}
+
+/* Layanan */
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.svc{background:var(--soft);border-radius:var(--r);padding:26px}
+.svc .ic{width:52px;height:52px;border-radius:14px;background:var(--ink);color:var(--accent);display:grid;place-items:center;margin-bottom:16px}
+.svc h3{font-size:1.08rem;margin-bottom:6px}
+.svc p{color:var(--muted);font-size:.94rem}
+
+/* Keunggulan */
+.dark{background:var(--ink);color:#fff}
+.dark .lead{color:#c0c4c9}
+.why{display:flex;gap:16px;align-items:flex-start;padding:22px;border:1px solid var(--line);border-radius:var(--r);background:var(--ink2)}
+.why svg{color:var(--accent)}
+.why h3{font-size:1.05rem;margin-bottom:4px}
+.why p{color:#c0c4c9;font-size:.93rem}
+
+/* Cara kerja (urutan nyata, jadi bernomor) */
+.steps{counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{position:relative;padding:26px 22px 22px;border-radius:var(--r);border:2px solid var(--ink)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:20px;width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--ink);font-weight:800;display:grid;place-items:center}
+.step h3{font-size:1.05rem;margin-bottom:4px}
+.step p{color:var(--muted);font-size:.93rem}
+
+/* Testimoni */
+.quote{background:var(--paper);border-radius:var(--r);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
+.stars{color:var(--accent-d);letter-spacing:2px}
+.quote p{font-size:1rem}
+.quote footer{color:var(--muted);font-size:.88rem;margin-top:auto}
+.bg-soft{background:var(--soft)}
+
+/* Lokasi */
+.loc{display:grid;gap:28px;grid-template-columns:1fr 1.1fr}
+@media(max-width:860px){.loc{grid-template-columns:1fr}}
+.info p{margin-bottom:10px}
+.info strong{display:block}
+table{width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:.95rem}
+td{padding:9px 4px;border-bottom:1px solid #e3e4e6}
+td:last-child{text-align:right;font-weight:500}
+tr.today{background:#fff6dc;font-weight:600}
+.map{border-radius:var(--r);overflow:hidden;min-height:340px;box-shadow:var(--shadow);background:#e9e9e6}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+/* Kontak */
+.contact{display:grid;gap:28px;grid-template-columns:1fr 1fr;align-items:start}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+form{background:var(--paper);color:var(--text);border-radius:var(--r);padding:26px}
+label{display:block;font-weight:600;font-size:.92rem;margin:0 0 6px}
+input,textarea{width:100%;font:inherit;padding:13px 14px;border:2px solid #d5d7da;border-radius:12px;margin-bottom:16px;background:#fff}
+input:focus,textarea:focus{border-color:var(--accent-d);outline:none;box-shadow:0 0 0 3px rgba(255,180,0,.35)}
+textarea{min-height:110px;resize:vertical}
+.stack{display:flex;flex-direction:column;gap:12px;margin-top:22px}
+.btn-lg{min-height:60px;font-size:1.1rem}
+
+/* Foto & galeri: slot berisi gradien + ilustrasi sampai foto asli diisi lewat objek FOTO di script */
+.photo{position:relative;margin:0;overflow:hidden;border-radius:var(--r);background:linear-gradient(135deg,#34383e,#1f2124);color:rgba(255,184,0,.55);display:grid;place-items:center;aspect-ratio:4/3}
+.photo>svg{width:34%;height:auto;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;color:#fff;font-size:.9rem;font-weight:500;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.gal{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+.gal .photo:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;min-height:260px}
+.gal .photo:hover img{transform:scale(1.04)}
+@media(max-width:700px){.gal{grid-template-columns:1fr 1fr}.gal .photo:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}}
+.card-hero .photo{margin:-26px -26px 18px;border-radius:var(--r) var(--r) 0 0;aspect-ratio:16/10}
+
+/* Footer */
+footer.site{background:#15171a;color:#b4b8bd;padding:40px 0 100px;font-size:.93rem}
+footer.site .wrap{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:8px}
+footer.site a{text-decoration:none}footer.site a:hover{color:var(--accent)}
+.copy{grid-column:1/-1;border-top:1px solid #2b2e33;padding-top:18px;font-size:.85rem}
+
+/* WhatsApp mengambang */
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.fab:hover{background:#178f4a}
+.fab svg{width:32px;height:32px}
+
+/* Animasi muncul (hanya pada elemen .fade) */
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.fade.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<!-- Kumpulan ikon SVG (dipakai ulang lewat <use>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-engine" viewBox="0 0 24 24"><path d="M4 9h3l1-2h6l1 2h3v8H4zM2 12v3M22 12v3M10 4h4"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></symbol>
+  <symbol id="i-oil" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+  <symbol id="i-tire" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></symbol>
+  <symbol id="i-bike" viewBox="0 0 24 24"><circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-8h5l3 8M10 8L8 5H6M13 12h-5"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2.5 4 2.5S16 14 16 14M9 9.5h.01M15 9.5h.01"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8zM7.5 8.5h.01"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11.5A7 7 0 0 0 5 9.5C5 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-moto" viewBox="0 0 64 40"><circle cx="12" cy="29" r="8"/><circle cx="52" cy="29" r="8"/><path d="M12 29l9-12h14l6 12M21 17l-3-5h-5M35 17l5-7h7M24 29h14l3-12M30 12h8"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 2.4a10.6 10.6 0 1 1-5.5 19.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4A10.6 10.6 0 0 1 16 5.4zm-4 5.3c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.100s1.400 3.600 1.600 3.900c.2.2 2.600 4.100 6.400 5.600 3.100 1.200 3.700.9 4.400.9.700-.1 2.200-.9 2.500-1.800.3-.9.3-1.600.2-1.800-.1-.2-.3-.3-.7-.5l-2.300-1.100c-.3-.1-.6-.2-.8.200l-1 1.200c-.2.200-.4.300-.7.100-.4-.2-1.500-.6-2.800-1.700-1-.9-1.700-2-1.900-2.400-.2-.4 0-.5.200-.7l.5-.6c.2-.2.200-.4.300-.6.100-.2 0-.4 0-.6l-1-2.400c-.3-.6-.5-.5-.7-.5z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#beranda" aria-label="Lucky Motor, kembali ke atas">Lucky <b>Motor</b></a>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+      <svg class="ico"><use href="#i-menu"/></svg>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="#layanan">Layanan</a></li>
+      <li><a href="#keunggulan">Keunggulan</a></li>
+      <li><a href="#testimoni">Testimoni</a></li>
+      <li><a href="#lokasi">Lokasi</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+      <li><a class="btn btn-wa" href="https://wa.me/6285792396800" target="_blank" rel="noopener">Hubungi via WhatsApp</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="beranda">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="badges">
+        <span class="chip"><span class="star" aria-hidden="true">★</span> 4,1 dari 70 ulasan Google</span>
+        <span class="chip" role="status"><span class="dot" id="dot"></span><span id="statusText">Memeriksa jam buka…</span></span>
+      </div>
+      <h1>Servis cepat, jujur, dan terpercaya untuk motor Anda.</h1>
+      <p>Lucky Motor di Samsam, Kerambitan, Tabanan. Dari ganti oli sampai perbaikan mesin, kami kerjakan dengan ramah dan jelas sebelum tindakan dimulai.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/6285792396800?text=Halo%20Lucky%20Motor%2C%20saya%20ingin%20bertanya%20tentang%20servis%20motor." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Chat WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+6285792396800"><svg class="ico"><use href="#i-phone"/></svg>Telepon 0857-9239-6800</a>
+      </div>
+    </div>
+    <!-- GANTI: boleh diganti foto bengkel/pemilik (gunakan <img src="foto.jpg" alt="Bengkel Lucky Motor"> ) -->
+    <aside class="card-hero" aria-label="Ringkasan bengkel">
+      <figure class="photo" data-foto="hero" data-alt="Tampak depan bengkel Lucky Motor di Samsam, Tabanan"><svg viewBox="0 0 64 40" aria-hidden="true"><use href="#i-moto"/></svg></figure>
+      <h3>Lucky Motor</h3>
+      <div class="big">4,1<span>★</span></div>
+      <small>Rating Google Maps, 70 ulasan</small>
+      <hr>
+      <ul>
+        <li><svg class="ico"><use href="#i-check"/></svg>Servis rutin &amp; perbaikan mesin</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Sparepart motor tersedia</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Harga standar, pelayanan ramah</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- LAYANAN -->
+<section id="layanan">
+  <div class="wrap">
+    <h2 class="fade">Layanan kami</h2>
+    <p class="lead fade">Semua kebutuhan motor harian Anda, dari perawatan ringan sampai perbaikan berat.</p>
+    <div class="grid g3">
+      <article class="svc fade"><div class="ic"><svg class="ico"><use href="#i-wrench"/></svg></div><h3>Servis Motor Rutin</h3><p>Perawatan berkala agar motor tetap nyaman dan aman dipakai.</p></article>
+      <article class="svc fade"><div class="ic"><svg class="ico"><use href="#i-engine"/></svg></div><h3>Perbaikan Mesin</h3><p>Penanganan masalah mesin, dari kerusakan ringan sampai berat.</p></article>
+      <article class="svc fade"><div class="ic"><svg class="ico"><use href="#i-box"/></svg></div><h3>Sparepart Motor</h3><p>Tersedia berbagai sparepart, langsung dipasang di tempat.</p></article>
+      <article class="svc fade"><div class="ic"><svg class="ico"><use href="#i-oil"/></svg></div><h3>Ganti Oli</h3><p>Ganti oli cepat supaya mesin tetap terlumasi dengan baik.</p></article>
+      <article class="svc fade"><div class="ic"><svg class="ico"><use href="#i-tire"/></svg></div><h3>Ganti Ban</h3><p>Pergantian ban motor dengan pengerjaan rapi.</p></article>
+      <article class="svc fade"><div class="ic"><svg class="ico"><use href="#i-bike"/></svg></div><h3>Jual Beli Sepeda Anak</h3><p>Tersedia jual beli sepeda anak. Tanyakan stok lewat WhatsApp.</p></article>
+      <article class="svc fade"><div class="ic"><svg class="ico"><use href="#i-gear"/></svg></div><h3>Servis Sepeda Gayung</h3><p>Perbaikan dan perawatan sepeda gayung (sepeda onthel).</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section id="keunggulan" class="dark">
+  <div class="wrap">
+    <h2 class="fade">Mengapa memilih Lucky Motor</h2>
+    <p class="lead fade">Alasan pelanggan kembali lagi, berdasarkan ulasan mereka.</p>
+    <div class="grid g3">
+      <div class="why fade"><svg class="ico"><use href="#i-smile"/></svg><div><h3>Pelayanan ramah</h3><p>Kami melayani dengan sopan dan mau menjelaskan keluhan motor Anda.</p></div></div>
+      <div class="why fade"><svg class="ico"><use href="#i-tag"/></svg><div><h3>Harga standar dan wajar</h3><p>Biaya sesuai pekerjaan, tidak berlebihan.</p></div></div>
+      <div class="why fade"><svg class="ico"><use href="#i-heart"/></svg><div><h3>Bengkel langganan sejak lama</h3><p>Banyak pelanggan yang sudah bertahun-tahun servis di sini.</p></div></div>
+      <div class="why fade"><svg class="ico"><use href="#i-engine"/></svg><div><h3>Kerusakan ringan sampai berat</h3><p>Dari tambal ban sampai urusan mesin, bisa ditangani.</p></div></div>
+      <div class="why fade"><svg class="ico"><use href="#i-box"/></svg><div><h3>Sparepart tersedia</h3><p>Sparepart ada di tempat, tidak perlu mencari ke mana-mana.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA KERJA -->
+<section id="cara-kerja">
+  <div class="wrap">
+    <h2 class="fade">Cara kerja</h2>
+    <p class="lead fade">Empat langkah sederhana sampai motor Anda siap jalan lagi.</p>
+    <div class="steps">
+      <div class="step fade"><h3>Datang atau hubungi</h3><p>Datang ke bengkel atau kirim pesan lewat WhatsApp.</p></div>
+      <div class="step fade"><h3>Pengecekan</h3><p>Montir memeriksa motor dan mencari penyebab keluhan.</p></div>
+      <div class="step fade"><h3>Konfirmasi tindakan dan estimasi</h3><p>Kami jelaskan yang perlu dikerjakan. Pengerjaan dimulai setelah Anda setuju.</p></div>
+      <div class="step fade"><h3>Motor selesai</h3><p>Motor dikembalikan setelah pekerjaan selesai.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERI: isi foto asli lewat objek FOTO di bagian <script> (kunci g1–g6). Foto pertama tampil paling besar. -->
+<section id="galeri">
+  <div class="wrap">
+    <h2 class="fade">Suasana bengkel</h2>
+    <p class="lead fade">Sekilas tentang tempat dan pengerjaan di Lucky Motor.</p>
+    <div class="gal fade">
+      <figure class="photo" data-foto="g1" data-alt="Tampak depan bengkel Lucky Motor"><svg viewBox="0 0 64 40" aria-hidden="true"><use href="#i-moto"/></svg><figcaption>Bengkel Lucky Motor, Samsam</figcaption></figure>
+      <figure class="photo" data-foto="g2" data-alt="Montir sedang memeriksa motor"><svg viewBox="0 0 64 40" aria-hidden="true"><use href="#i-moto"/></svg><figcaption>Pengecekan motor</figcaption></figure>
+      <figure class="photo" data-foto="g3" data-alt="Rak sparepart motor"><svg viewBox="0 0 64 40" aria-hidden="true"><use href="#i-moto"/></svg><figcaption>Sparepart</figcaption></figure>
+      <figure class="photo" data-foto="g4" data-alt="Proses ganti oli motor"><svg viewBox="0 0 64 40" aria-hidden="true"><use href="#i-moto"/></svg><figcaption>Ganti oli</figcaption></figure>
+      <figure class="photo" data-foto="g5" data-alt="Pemasangan ban motor"><svg viewBox="0 0 64 40" aria-hidden="true"><use href="#i-moto"/></svg><figcaption>Ganti ban</figcaption></figure>
+      <figure class="photo" data-foto="g6" data-alt="Sepeda anak di Lucky Motor"><svg viewBox="0 0 64 40" aria-hidden="true"><use href="#i-moto"/></svg><figcaption>Sepeda anak</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section id="testimoni" class="bg-soft">
+  <div class="wrap">
+    <h2 class="fade">Kata pelanggan</h2>
+    <p class="lead fade">Ringkasan ulasan di Google Maps. Nama disingkat untuk menjaga privasi.</p>
+    <!-- GANTI: sesuaikan inisial dan isi dengan ulasan asli yang diizinkan tampil -->
+    <div class="grid g3">
+      <figure class="quote fade"><div class="stars" aria-label="5 bintang">★★★★★</div><blockquote><p>“Pelayanan servis motor sangat baik, langganan dari dulu.”</p></blockquote><footer>— I. W., pelanggan</footer></figure>
+      <figure class="quote fade"><div class="stars" aria-label="4 bintang">★★★★☆</div><blockquote><p>“Tempat sparepart &amp; servis. Pelayanan bagus, harga standar.”</p></blockquote><footer>— K. S., pelanggan</footer></figure>
+      <figure class="quote fade"><div class="stars" aria-label="5 bintang">★★★★★</div><blockquote><p>“Bengkel langganan, hasil selalu memuaskan, pelayanan ramah.”</p></blockquote><footer>— M. A., pelanggan</footer></figure>
+    </div>
+    <!-- GANTI: tempel link halaman Lucky Motor di Google Maps -->
+    <p style="margin-top:30px"><a class="btn btn-dark" id="linkUlasan" href="https://www.google.com/maps/search/?api=1&query=Lucky+Motor+Samsam+Kerambitan+Tabanan" target="_blank" rel="noopener">Lihat semua ulasan di Google Maps</a></p>
+  </div>
+</section>
+
+<!-- LOKASI -->
+<section id="lokasi">
+  <div class="wrap">
+    <h2 class="fade">Lokasi &amp; jam buka</h2>
+    <div class="loc">
+      <div class="info fade">
+        <p><strong>Alamat</strong>Samsam, Kec. Kerambitan, Kabupaten Tabanan, Bali 82161</p>
+        <p><strong>Plus code</strong>F3HW+7V Samsam, Kabupaten Tabanan, Bali</p>
+        <p><strong>Jam operasional</strong></p>
+        <table aria-label="Jam operasional"><tbody id="jam"></tbody></table>
+        <a class="btn btn-acc" href="https://www.google.com/maps/dir/?api=1&destination=Lucky+Motor+Samsam+Kerambitan+Tabanan" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Petunjuk Arah</a>
+      </div>
+      <div class="map fade">
+        <iframe title="Peta lokasi Lucky Motor di Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Lucky+Motor+Samsam+Kerambitan+Tabanan&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="dark">
+  <div class="wrap contact">
+    <div class="fade">
+      <h2>Ada keluhan pada motor Anda?</h2>
+      <p class="lead">Ceritakan keluhannya. Kami balas lewat WhatsApp.</p>
+      <div class="stack">
+        <a class="btn btn-wa btn-lg" href="https://wa.me/6285792396800" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Chat WhatsApp 0857-9239-6800</a>
+        <a class="btn btn-ghost btn-lg" href="tel:+6285792396800"><svg class="ico"><use href="#i-phone"/></svg>Telepon sekarang</a>
+      </div>
+    </div>
+    <form id="form" class="fade" novalidate>
+      <label for="nama">Nama</label>
+      <input id="nama" name="nama" autocomplete="name" required>
+      <label for="motor">Jenis motor</label>
+      <input id="motor" name="motor" placeholder="Contoh: Honda Beat 2019" required>
+      <label for="keluhan">Keluhan</label>
+      <textarea id="keluhan" name="keluhan" placeholder="Contoh: mesin sulit hidup di pagi hari" required></textarea>
+      <button class="btn btn-wa btn-lg" type="submit" style="width:100%">Kirim ke WhatsApp</button>
+      <p id="err" role="alert" style="color:#c0392b;font-size:.9rem;margin-top:10px"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><h3>Lucky Motor</h3><p>Bengkel Sepeda Motor<br>Servis cepat, jujur, dan terpercaya untuk motor Anda.</p></div>
+    <div><h3>Alamat</h3><p>Samsam, Kec. Kerambitan, Kabupaten Tabanan, Bali 82161</p></div>
+    <div><h3>Kontak</h3><p><a href="tel:+6285792396800">0857-9239-6800</a><br><a href="https://wa.me/6285792396800" target="_blank" rel="noopener">WhatsApp</a></p>
+      <!-- GANTI: tambahkan tautan Instagram/Facebook jika ada -->
+    </div>
+    <p class="copy">© <span id="year"></span> Lucky Motor. Hak cipta dilindungi.</p>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/6285792396800?text=Halo%20Lucky%20Motor%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener" aria-label="Chat WhatsApp Lucky Motor"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+/* GANTI JAM BUKA DI SINI. Format: [jamBuka, jamTutup] dalam jam desimal, atau null jika libur.
+   Hari: 0 = Minggu ... 6 = Sabtu. Jam buka 08.00 hanyalah placeholder. */
+const JAM = {
+  1:[8,17], 2:[8,17], 3:[8,17], 4:[8,17], 5:[8,17], 6:[8,17], 0:[8,17]
+};
+const NAMA_HARI = ['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
+const WA = '6285792396800';
+const fmt = n => String(Math.floor(n)).padStart(2,'0') + '.' + String(Math.round((n%1)*60)).padStart(2,'0');
+
+// Waktu saat ini di zona WITA (Bali), apa pun zona perangkat pengunjung
+function sekarangWITA(){
+  const p = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Makassar',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  const g = t => p.find(x => x.type===t).value;
+  const hari = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));
+  return {hari, jam:(+g('hour')%24) + (+g('minute'))/60};
+}
+
+// Tabel jam operasional & sorot hari ini
+const now = sekarangWITA();
+document.getElementById('jam').innerHTML = [1,2,3,4,5,6,0].map(h =>
+  `<tr class="${h===now.hari?'today':''}"><td>${NAMA_HARI[h]}</td><td>${JAM[h] ? fmt(JAM[h][0])+' – '+fmt(JAM[h][1]) : 'Tutup'}</td></tr>`).join('');
+
+// Status buka/tutup
+(function(){
+  const j = JAM[now.hari], dot = document.getElementById('dot'), t = document.getElementById('statusText');
+  if (j && now.jam >= j[0] && now.jam < j[1]) {
+    dot.className = 'dot buka'; t.textContent = 'Buka sekarang, tutup pukul ' + fmt(j[1]);
+  } else {
+    dot.className = 'dot tutup'; t.textContent = 'Tutup sekarang' + (j && now.jam < j[0] ? ', buka pukul ' + fmt(j[0]) : '');
+  }
+})();
+
+// Menu hamburger
+const burger = document.getElementById('burger'), menu = document.getElementById('menu');
+burger.addEventListener('click', () => {
+  const open = menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open);
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); burger.setAttribute('aria-expanded', false); }));
+
+// Menu aktif saat scroll
+const links = [...menu.querySelectorAll('a[href^="#"]')];
+const spy = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+}), {rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+
+// Animasi muncul
+const fadeObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); fadeObs.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll('.fade').forEach(el => fadeObs.observe(el));
+
+// Form → pesan terformat ke WhatsApp
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, err = document.getElementById('err');
+  const nama = f.nama.value.trim(), motor = f.motor.value.trim(), keluhan = f.keluhan.value.trim();
+  if (!nama || !motor || !keluhan) { err.textContent = 'Mohon isi nama, jenis motor, dan keluhan.'; return; }
+  err.textContent = '';
+  const pesan = `Halo Lucky Motor,\n\nNama: ${nama}\nJenis motor: ${motor}\nKeluhan: ${keluhan}\n\nTerima kasih.`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(pesan)}`, '_blank', 'noopener');
+});
+
+/* GANTI FOTO DI SINI. Isi dengan nama file (mis. 'foto/depan.jpg') atau URL foto asli bengkel.
+   Biarkan '' jika belum ada, slot tetap tampil rapi. Disarankan JPG/WebP, lebar maks. 1600px, di bawah 300 KB. */
+const FOTO = {
+  hero:'',  // tampak depan bengkel (rasio 16:10)
+  g1:'',    // foto besar utama galeri
+  g2:'', g3:'', g4:'', g5:'', g6:''
+};
+document.querySelectorAll('[data-foto]').forEach(box => {
+  const src = FOTO[box.dataset.foto];
+  if (!src) return;
+  const img = new Image();
+  img.loading = 'lazy'; img.decoding = 'async'; img.alt = box.dataset.alt || '';
+  img.onload = () => { box.querySelector('svg').style.display = 'none'; box.prepend(img); };
+  img.src = src; // jika gagal dimuat, slot tetap menampilkan placeholder
+});
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
